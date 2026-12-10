@@ -1,70 +1,13 @@
 <!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Risk App — мониторинг ракеты</title>
-  <link rel="stylesheet" href="Stylesheets/style.css">
-</head>
-<body>
-
-  <header class="top">
-    <div class="top__brand">
-      <svg class="top__logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c3 2.5 4.5 6 4.5 10.5L18 15v4l-3-1.5h-6L6 19v-4l1.5-2.5C7.5 8 9 4.5 12 2Zm0 6.5a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5ZM10 19h4l-2 3-2-3Z"/></svg>
-      <div>
-        <h1 class="top__title">Risk App</h1>
-        <p class="top__sub">Мониторинг систем ракеты</p>
-      </div>
-    </div>
-    <div class="top__meta">
-      <span class="summary" id="summary" data-status="ok">Все системы в норме</span>
-      <button class="sim" id="sim" type="button" aria-pressed="true">Симуляция: вкл</button>
-    </div>
-  </header>
-
-  <nav class="tabs" role="tablist" aria-label="Разделы">
-    <button class="tab" role="tab" id="tab-life" aria-controls="panel-life" aria-selected="true">
-      <span class="tab__num">01</span> Жизнеобеспечение <span class="tab__badge" data-badge="life"></span>
-    </button>
-    <button class="tab" role="tab" id="tab-energy" aria-controls="panel-energy" aria-selected="false" tabindex="-1">
-      <span class="tab__num">02</span> Энергетика <span class="tab__badge" data-badge="energy"></span>
-    </button>
-    <button class="tab" role="tab" id="tab-safety" aria-controls="panel-safety" aria-selected="false" tabindex="-1">
-      <span class="tab__num">03</span> Безопасность ракеты <span class="tab__badge" data-badge="safety"></span>
-    </button>
-  </nav>
-
-  <main class="page">
-
-    <section class="panel" role="tabpanel" id="panel-life" aria-labelledby="tab-life">
-      <h2 class="group__title">Среда и ресурсы экипажа</h2>
-      <div class="grid" data-group="life-env"></div>
-      <h2 class="group__title">Аптечка</h2>
-      <ul class="stock" data-stock="medkit"></ul>
-    </section>
-
-    <section class="panel" role="tabpanel" id="panel-energy" aria-labelledby="tab-energy" hidden>
-      <h2 class="group__title">Топливо</h2>
-      <div class="grid" data-group="energy-fuel"></div>
-      <h2 class="group__title">Электроэнергия</h2>
-      <div class="grid" data-group="energy-power"></div>
-      <h2 class="group__title">Теплоэнергия</h2>
-      <div class="grid" data-group="energy-heat"></div>
-      <h2 class="group__title">Ядерное топливо</h2>
-      <div class="grid" data-group="energy-nuclear"></div>
-    </section>
-
-    <section class="panel" role="tabpanel" id="panel-safety" aria-labelledby="tab-safety" hidden>
-      <h2 class="group__title">Сигнал и связь</h2>
-      <div class="grid" data-group="safety-signal"></div>
-      <h2 class="group__title">Аварийные маяки</h2>
-      <ul class="units" data-units="beacons"></ul>
-      <h2 class="group__title">Аварийные отсеки</h2>
-      <ul class="units" data-units="bays"></ul>
-    </section>
-
-  </main>
-
-  <script src="Javascripts/scripts.js"></script>
-</body>
+<html lang="ru" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Risk App — мониторинг ракеты</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
